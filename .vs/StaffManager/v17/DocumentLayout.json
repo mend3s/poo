@@ -1,0 +1,554 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\AusenciasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\Controllers\\AusenciasController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\SolicitacaoCreateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\SolicitacaoCreateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\SolicitacaoListDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\SolicitacaoListDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\FuncionariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\Controllers\\FuncionariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioDetailDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\FuncionarioDetailDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioCreateUpdateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\FuncionarioCreateUpdateDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\StatusUpdateRequestDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\StatusUpdateRequestDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioNomeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\FuncionarioNomeDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioListDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\FuncionarioListDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\PagedResultDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\PagedResultDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\PaginationDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\PaginationDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\LookupController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\Controllers\\LookupController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\UsuariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\Controllers\\UsuariosController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\UserCreateRequestDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\UserCreateRequestDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\UserDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\LoginRequestDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\DTOs\\LoginRequestDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\StaffManager.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\StaffManager.Api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Infrastructure\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Infrastructure\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\SolicitacaoAusencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\SolicitacaoAusencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Infrastructure\\StaffManager.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Infrastructure\\StaffManager.Infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\FuncionarioBeneficio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\FuncionarioBeneficio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\TIpoAusencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\TIpoAusencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Beneficio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Beneficio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Senioridade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Senioridade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Cargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Cargo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Departamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:StaffManager.Core\\Role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SolicitacaoCreateDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\SolicitacaoCreateDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\SolicitacaoCreateDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\SolicitacaoCreateDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\SolicitacaoCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:22:02.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Program.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Program.cs",
+              "RelativeToolTip": "StaffManager.Api\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:05:32.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SolicitacaoListDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\SolicitacaoListDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\SolicitacaoListDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\SolicitacaoListDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\SolicitacaoListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:21:40.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "StaffManager.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:57:02.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AusenciasController.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\AusenciasController.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\Controllers\\AusenciasController.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\AusenciasController.cs",
+              "RelativeToolTip": "StaffManager.Api\\Controllers\\AusenciasController.cs",
+              "ViewState": "AgIAAJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:21:15.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FuncionariosController.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\FuncionariosController.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\Controllers\\FuncionariosController.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\FuncionariosController.cs",
+              "RelativeToolTip": "StaffManager.Api\\Controllers\\FuncionariosController.cs",
+              "ViewState": "AgIAADYBAAAAAAAAAAAUwEEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:20:37.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FuncionarioDetailDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioDetailDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\FuncionarioDetailDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioDetailDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\FuncionarioDetailDto.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAowCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:19:24.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FuncionarioCreateUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\FuncionarioCreateUpdateDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioCreateUpdateDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\FuncionarioCreateUpdateDto.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAA/wCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:18:56.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StatusUpdateRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\StatusUpdateRequestDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\StatusUpdateRequestDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\StatusUpdateRequestDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\StatusUpdateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:22:27.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FuncionarioNomeDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioNomeDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\FuncionarioNomeDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioNomeDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\FuncionarioNomeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:18:25.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FuncionarioListDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioListDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\FuncionarioListDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\FuncionarioListDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\FuncionarioListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:17:43.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PagedResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\PagedResultDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\PagedResultDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\PagedResultDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\PagedResultDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:17:16.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PaginationDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\PaginationDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\PaginationDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\PaginationDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\PaginationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:16:53.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LookupController.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\LookupController.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\Controllers\\LookupController.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\LookupController.cs",
+              "RelativeToolTip": "StaffManager.Api\\Controllers\\LookupController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAuwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:15:52.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsuariosController.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\UsuariosController.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\Controllers\\UsuariosController.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\Controllers\\UsuariosController.cs",
+              "RelativeToolTip": "StaffManager.Api\\Controllers\\UsuariosController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAYwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:14:10.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserCreateRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\UserCreateRequestDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\UserCreateRequestDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\UserCreateRequestDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\UserCreateRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T03:13:43.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:58:41.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "StaffManager.Api\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "StaffManager.Api\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T02:57:51.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StaffManager.Api.csproj",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\StaffManager.Api.csproj",
+              "RelativeDocumentMoniker": "StaffManager.Api\\StaffManager.Api.csproj",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\StaffManager.Api.csproj",
+              "RelativeToolTip": "StaffManager.Api\\StaffManager.Api.csproj",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T00:15:55.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Infrastructure\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StaffManager.Infrastructure\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Infrastructure\\AppDbContext.cs",
+              "RelativeToolTip": "StaffManager.Infrastructure\\AppDbContext.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAUwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:04:08.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "StaffManager.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Api\\appsettings.json",
+              "RelativeToolTip": "StaffManager.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T01:04:59.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SolicitacaoAusencia.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\SolicitacaoAusencia.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\SolicitacaoAusencia.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\SolicitacaoAusencia.cs",
+              "RelativeToolTip": "StaffManager.Core\\SolicitacaoAusencia.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA0wBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:03:10.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "StaffManager.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Infrastructure\\StaffManager.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "StaffManager.Infrastructure\\StaffManager.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Infrastructure\\StaffManager.Infrastructure.csproj",
+              "RelativeToolTip": "StaffManager.Infrastructure\\StaffManager.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T00:15:36.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FuncionarioBeneficio.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\FuncionarioBeneficio.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\FuncionarioBeneficio.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\FuncionarioBeneficio.cs",
+              "RelativeToolTip": "StaffManager.Core\\FuncionarioBeneficio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:02:11.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Funcionario.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Funcionario.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Funcionario.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Funcionario.cs",
+              "RelativeToolTip": "StaffManager.Core\\Funcionario.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAA0wDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:01:44.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "TIpoAusencia.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\TIpoAusencia.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\TIpoAusencia.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\TIpoAusencia.cs",
+              "RelativeToolTip": "StaffManager.Core\\TIpoAusencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T01:01:23.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Beneficio.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Beneficio.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Beneficio.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Beneficio.cs",
+              "RelativeToolTip": "StaffManager.Core\\Beneficio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:56:39.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Senioridade.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Senioridade.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Senioridade.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Senioridade.cs",
+              "RelativeToolTip": "StaffManager.Core\\Senioridade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:56:16.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Banco.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Banco.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Banco.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Banco.cs",
+              "RelativeToolTip": "StaffManager.Core\\Banco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:55:37.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Cargo.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Cargo.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Cargo.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Cargo.cs",
+              "RelativeToolTip": "StaffManager.Core\\Cargo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:55:15.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Departamento.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Departamento.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Departamento.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Departamento.cs",
+              "RelativeToolTip": "StaffManager.Core\\Departamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:54:55.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Usuario.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Usuario.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Usuario.cs",
+              "RelativeToolTip": "StaffManager.Core\\Usuario.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:52:57.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Role.cs",
+              "RelativeDocumentMoniker": "StaffManager.Core\\Role.cs",
+              "ToolTip": "C:\\Users\\mendes\\Desktop\\college\\web\\StaffManager\\StaffManager.Core\\Role.cs",
+              "RelativeToolTip": "StaffManager.Core\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T00:51:41.807Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

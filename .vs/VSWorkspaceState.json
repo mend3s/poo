@@ -1,0 +1,10 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\StaffManager.Api",
+    "\\StaffManager.Api\\Controllers",
+    "\\StaffManager.Api\\DTOs"
+  ],
+  "SelectedNode": "\\StaffManager.Api\\Controllers\\AusenciasController.cs",
+  "PreviewInSolutionExplorer": false
+}

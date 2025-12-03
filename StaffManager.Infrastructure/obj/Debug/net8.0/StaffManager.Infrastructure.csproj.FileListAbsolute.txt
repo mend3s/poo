@@ -1,0 +1,17 @@
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\bin\Debug\net8.0\StaffManager.Infrastructure.deps.json
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\bin\Debug\net8.0\StaffManager.Infrastructure.runtimeconfig.json
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\bin\Debug\net8.0\StaffManager.Infrastructure.dll
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\bin\Debug\net8.0\StaffManager.Infrastructure.pdb
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\bin\Debug\net8.0\StaffManager.Core.dll
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\bin\Debug\net8.0\StaffManager.Core.pdb
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.AssemblyInfo.cs
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffMan.5FA4B655.Up2Date
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.dll
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\refint\StaffManager.Infrastructure.dll
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.pdb
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\StaffManager.Infrastructure.genruntimeconfig.cache
+C:\Users\mendes\Desktop\college\web\StaffManager\StaffManager.Infrastructure\obj\Debug\net8.0\ref\StaffManager.Infrastructure.dll
